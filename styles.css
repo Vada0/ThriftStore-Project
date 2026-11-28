@@ -852,18 +852,38 @@ main > .page > h2 {
     flex-wrap: wrap;
     padding: 14px 0;
   }
-
   
-    .bundle-grid,
-    .seller-grid {
-        display: flex;
-        flex-wrap: wrap;
-    }
+  .bundle-grid,
+   .seller-grid {
+      display: flex;
+      flex-wrap: wrap;
+  }
 
-    .bundle-card,
-    .seller-card {
-        flex: 0 1 calc(50% - 9px);
-    }
+  .bundle-card,
+   .seller-card {
+      flex: 0 1 calc(50% - 9px);
+  }
+
+  .sell-layout,
+  .about {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .sell-layout {
+    min-height: auto;
+    gap: 30px;
+    padding: 40px 0;
+  }
+
+  #sell-form {
+    width: 100%;
+  }
+
+  .about > img {
+    height: 400px;
+  }
+
 
 }
 
@@ -940,4 +960,128 @@ main > .page > h2 {
         flex-wrap: wrap;
         gap: 0 16px;
     }
+
+
+    .sell-layout h1,
+    .about h1 {
+        letter-spacing: -3px;
+    }
+
+
+
+
+}
+
+
+  /* sell page */
+.sell-layout {
+    display: grid;
+    min-height: 638px;
+    grid-template-columns: 1.05fr 0.75fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.sell-layout > div > p:first-child,
+.about > div > p:first-child {
+    color: var(--muted);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 1.15px;
+}
+
+.sell-layout h1,
+.about h1 {
+    margin: 22px 0 0;
+    font-weight: 700;
+    letter-spacing: -5px;
+    line-height: 0.99;
+}
+
+.sell-layout h1 {
+    font-size: clamp(50px, 5vw, 70px);
+}
+
+.sell-layout > div > p:last-child {
+    max-width: 415px;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+#sell-form {
+    border: 1px solid var(--line);
+    padding: 27px 26px 24px;
+    background: var(--paper);
+}
+
+#sell-form h2 {
+    margin: 0 0 21px;
+    font-size: 19px;
+}
+
+#sell-form label {
+    display: block;
+    margin: 14px 0 7px;
+    font-size: 9px;
+    font-weight: 500;
+}
+
+#sell-form input,
+#sell-form select {
+    width: 100%;
+    height: 39px;
+    margin-top: 7px;
+    border: 1px solid var(--line);
+    padding: 0 10px;
+    outline-color: var(--ink);
+    background: transparent;
+    color: var(--ink);
+    font-size: 10px;
+}
+
+#sell-form input:hover,
+#sell-form select:hover {
+    border-color: var(--ink);
+}
+
+#sell-form .button {
+    width: 100%;
+    margin-top: 19px;
+}
+
+#form-success {
+    color: var(--ink);
+    font-size: 9px;
+}
+
+/* About page */
+.about {
+    display: grid;
+    min-height: 526px;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: stretch;
+    border-bottom: 1px solid var(--line);
+}
+
+.about > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 32px;
+}
+
+.about h1 {
+    font-size: clamp(54px, 5.5vw, 77px);
+}
+
+.about > div > p:last-child {
+    max-width: 340px;
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.about > img {
+    height: 526px;
+    object-fit: cover;
+    filter: saturate(0.72);
 }

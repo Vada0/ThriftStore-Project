@@ -95,6 +95,16 @@ document.querySelectorAll(".add").forEach((button) => {
   });
 });
 
+const sellForm = document.querySelector("#sell-form");
+if (sellForm) {
+    sellForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!sellForm.reportValidity()) return;
+        document.querySelector("#form-success").hidden = false;
+        sellForm.reset();
+    });
+}
+
 const authForm = document.querySelector("#auth-form");
 if (authForm) {
   authForm.addEventListener("submit", (event) => {

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Sell - Styles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <a class="mobile-logo" href="index.html">styles<span>.</span></a>
+            <nav class="account-links" aria-label="Account">
+                <a href="login.html">Log in</a>
+                <a href="signup.html">Sign up</a>
+            </nav>
+            <p>Pre-loved, re-loved</p>
+        </div>
+        <button id="cart" type="button" aria-label="Shopping bag, 0 items">
+            <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 8h14l1 12H4L5 8Z"></path>
+                <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+            </svg>
+            <span class="cart-count" id="cart-count" aria-hidden="true">0</span>
+        </button>
+    </header>
+    <aside>
+        <a class="logo" href="index.html">styles<span>.</span></a>
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="collections.html">Collections</a>
+            <a class="active" href="sell.html" aria-current="page">Sell</a>
+            <a href="about.html">Our story</a>
+        </nav>
+    </aside>
+    <main>
+        <section id="sell" class="page">
+            <div class="sell-layout">
+                <div>
+                    <p>YOUR CLOSET CALLED</p>
+                    <h1>Let it go<span class="accent-dot">.</span><br><span>Keep it going<span class="accent-dot">.</span></span></h1>
+                    <p>Pass on the jacket you do not wear. Give it another life and make a little back.</p>
+                </div>
+                <form id="sell-form">
+                    <h2>Start with the details.</h2>
+                    <label>What are you passing on?
+                        <input name="item" type="text" placeholder="Vintage denim jacket" required>
+                    </label>
+                    <label>Size
+                        <select name="size" required>
+                            <option value="">Choose size</option>
+                            <option>XS</option>
+                            <option>S</option>
+                            <option>M</option>
+                            <option>L</option>
+                            <option>XL</option>
+                        </select>
+                    </label>
+                    <label>Condition
+                        <select name="condition" required>
+                            <option value="">Choose condition</option>
+                            <option>Like new</option>
+                            <option>Very good</option>
+                            <option>Good</option>
+                        </select>
+                    </label>
+                    <label>Your email
+                        <input name="email" type="email" placeholder="you@example.com" required>
+                    </label>
+                    <button class="button" type="submit">Get started</button>
+                    <p id="form-success" hidden>Details received for this demo. Nothing was sent.</p>
+                </form>
+            </div>
+        </section>
+        <footer class="site-footer">
+            <span>STYLES® — SECOND LIFE, FIRST CHOICE.</span>
+            <span>TAKE GOOD CARE OF GOOD THINGS.</span>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
