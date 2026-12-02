@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f1e5">
+    <meta name="description" content="Checkout your Styles pre-loved finds.">
+    <title>Checkout - Styles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="js/theme-init.js"></script>
+</head>
+
+<body>
+    <script src="js/header.js"></script>
+    <script src="js/sidebar.js"></script>
+    <main>
+        <p id="message" role="status"></p>
+        <section id="checkout" class="page">
+            <div class="page-heading">
+                <h1>Checkout<span class="accent-dot">.</span></h1>
+                <p>Just a demo for now. Your details stay here and no payment is taken.</p>
+            </div>
+            <p id="checkout-empty" class="checkout-empty" role="status" hidden>
+                Your bag is empty. <a href="shop.html">Browse the shop</a> to find something you love.
+            </p>
+            <div id="checkout-content" class="checkout-layout" hidden>
+                <form id="checkout-form" class="checkout-form">
+                    <h2>Shipping details</h2>
+                    <div class="checkout-fields">
+                        <label class="checkout-wide" for="checkout-name">Full name
+                            <input id="checkout-name" name="full-name" type="text" autocomplete="name" required>
+                        </label>
+                        <label class="checkout-wide" for="checkout-email">Email address
+                            <input id="checkout-email" name="email" type="email" autocomplete="email" required>
+                        </label>
+                        <label class="checkout-wide" for="checkout-address">Street address
+                            <input id="checkout-address" name="address" type="text" autocomplete="street-address"
+                                required>
+                        </label>
+                        <label for="checkout-city">City
+                            <input id="checkout-city" name="city" type="text" autocomplete="address-level2" required>
+                        </label>
+                        <label for="checkout-postal">ZIP / postal code
+                            <input id="checkout-postal" name="postal-code" type="text" autocomplete="postal-code"
+                                required>
+                        </label>
+                        <label class="checkout-wide" for="checkout-country">Country
+                            <select id="checkout-country" name="country" autocomplete="country-name" required>
+                                <option value="">Choose a country</option>
+                                <option>United States</option>
+                                <option>Canada</option>
+                                <option>United Kingdom</option>
+                                <option>Other</option>
+                            </select>
+                        </label>
+                    </div>
+                    <p class="checkout-note">This demo does not collect payment or send your information anywhere.</p>
+                    <button class="button checkout-submit" type="submit">Place demo order</button>
+                </form>
+                <section class="checkout-summary" aria-labelledby="checkout-summary-title">
+                    <h2 id="checkout-summary-title">Order summary</h2>
+                    <ul id="checkout-items" class="checkout-items"></ul>
+                    <p class="checkout-total">
+                        <span>Subtotal</span>
+                        <strong id="checkout-subtotal">$0</strong>
+                    </p>
+                    <p class="checkout-shipping"><span>Shipping</span><strong>Free (demo)</strong></p>
+                    <p class="checkout-total checkout-grand-total">
+                        <span>Total</span>
+                        <strong id="checkout-total">$0</strong>
+                    </p>
+                    <a class="checkout-back-link" href="bag.html">Back to your bag</a>
+                </section>
+            </div>
+            <section id="checkout-success" class="checkout-success" tabindex="-1" hidden
+                aria-labelledby="checkout-success-title">
+                <p class="checkout-eyebrow">THANK YOU</p>
+                <h2 id="checkout-success-title">Demo order complete<span class="accent-dot">.</span></h2>
+                <p>No payment was processed and no order was sent to a seller.</p>
+                <a class="button" href="shop.html">Continue shopping</a>
+            </section>
+        </section>
+        <script src="js/footer.js"></script>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

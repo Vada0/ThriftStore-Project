@@ -316,6 +316,59 @@ if (clearBagButton) {
   });
 }
 
+const checkoutForm = document.querySelector("#checkout-form");
+if (checkoutForm) {
+  const checkoutContent = document.querySelector("#checkout-content");
+  const checkoutEmpty = document.querySelector("#checkout-empty");
+  const checkoutItems = document.querySelector("#checkout-items");
+  const checkoutSuccess = document.querySelector("#checkout-success");
+
+  if (bagItems.length === 0) {
+    checkoutEmpty.hidden = false;
+    checkoutContent.hidden = true;
+  } else {
+    checkoutEmpty.hidden = true;
+    checkoutContent.hidden = false;
+    let subtotal = 0;
+    bagItems.forEach((item) => {
+      const lineTotal = item.price * item.quantity;
+      subtotal += lineTotal;
+
+      const row = document.createElement("li");
+      row.className = "checkout-item";
+
+      const itemName = document.createElement("span");
+      itemName.textContent = item.name;
+
+      const quantity = document.createElement("span");
+      quantity.textContent = `x${item.quantity}`;
+
+      const price = document.createElement("strong");
+      price.textContent = formatPrice(lineTotal);
+
+      row.append(itemName, quantity, price);
+      checkoutItems.append(row);
+    });
+
+    document.querySelector("#checkout-subtotal").textContent =
+      formatPrice(subtotal);
+    document.querySelector("#checkout-total").textContent =
+      formatPrice(subtotal);
+  }
+
+  checkoutForm.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!checkoutForm.reportValidity()) return;
+
+    bagItems.length = 0;
+    saveBag();
+    updateCart();
+    checkoutContent.hidden = true;
+    checkoutSuccess.hidden = false;
+    checkoutSuccess.focus();
+  });
+}
+
 const sellForm = document.querySelector("#sell-form");
 if (sellForm) {
   sellForm.addEventListener("submit", (event) => {
