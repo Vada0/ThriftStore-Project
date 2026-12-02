@@ -1,0 +1,16 @@
+@import url("styles.css");
+
+:root {
+  color-scheme: dark;
+  --paper: #191b1a;
+  --ink: #f4efe5;
+  --orange: #f39a3c;
+  --yellow: #f9ba32;
+  --blue: #8eb8cf;
+  --line: rgba(248, 241, 229, 0.2);
+  --muted: #b0aea8;
+}
+
+#form-success {
+  color: #83c99d;
+}

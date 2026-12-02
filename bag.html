@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f1e5">
+    <title>Your Bag - Styles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="js/theme-init.js"></script>
+</head>
+
+<body>
+    <script src="js/header.js"></script>
+    <script src="js/sidebar.js"></script>
+    <main>
+        <p id="message" role="status"></p>
+        <section id="bag" class="page">
+            <div class="page-heading">
+                <h1>Your bag<span class="accent-dot">.</span></h1>
+                <p>Pieces you have picked out, ready for their next story.</p>
+            </div>
+            <p id="bag-empty" role="status" hidden>
+                Your bag is empty. <a href="shop.html">Browse the shop</a> to find something you love.
+            </p>
+            <div id="bag-content" class="bag-layout" hidden>
+                <div id="bag-items" class="bag-items"></div>
+                <div class="bag-summary">
+                    <h2>Order summary</h2>
+                    <p class="bag-subtotal">
+                        <span>Subtotal</span>
+                        <strong id="bag-subtotal">$0</strong>
+                    </p>
+                    <a class="button" href="shop.html">Continue shopping</a>
+                    <button id="clear-bag" class="bag-clear" type="button">Empty bag</button>
+                </div>
+            </div>
+        </section>
+        <script src="js/footer.js"></script>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

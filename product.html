@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f1e5">
+    <meta name="description" content="Item details from Styles, considered pre-loved streetwear.">
+    <title>Product details - Styles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <script src="js/theme-init.js"></script>
+</head>
+
+<body>
+    <script src="js/header.js"></script>
+    <script src="js/sidebar.js"></script>
+    <main>
+        <p id="message" role="status"></p>
+        <section class="page product-page" aria-labelledby="product-name">
+            <a class="detail-back-link" href="shop.html">&larr; Back to shop</a>
+            <div class="product-detail-layout card" data-price="56"
+                data-description="A broken-in denim layer with plenty of life left in it. Easy to throw on and make your own.">
+                <figure class="product-detail-image">
+                    <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1100&q=85"
+                        alt="Vintage blue denim jacket">
+                    <span class="detail-condition">GREAT FIND</span>
+                </figure>
+                <div class="product-detail-copy">
+                    <p class="product-eyebrow">ONE-OFF FIND / OUTERWEAR</p>
+                    <h1 id="product-name">Washed denim jacket</h1>
+                    <p class="detail-price">$56</p>
+                    <p class="detail-description">A broken-in denim layer with plenty of life left in it. Easy to throw
+                        on and make your own.</p>
+                    <div class="detail-facts">
+                        <div><span>SIZE</span><strong>M</strong></div>
+                        <div><span>CONDITION</span><strong>Very good</strong></div>
+                    </div>
+                    <p class="detail-note">Pre-loved and one of a kind. Check the listed size and condition before adding
+                        it to your bag.</p>
+                    <button class="button add detail-add-button" type="button" data-item="Washed denim jacket">
+                        Add to bag <span aria-hidden="true">+</span>
+                    </button>
+                    <a class="detail-secondary-link" href="collections.html">
+                        Explore collections <span aria-hidden="true">&nearr;</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <script src="js/footer.js"></script>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

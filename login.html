@@ -6,40 +6,13 @@
     <meta name="theme-color" content="#f8f1e5">
     <title>Log in - Styles</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+    <script src="js/theme-init.js"></script>
 </head>
 <body class="auth-page">
-    <header>
-        <div class="header-left">
-            <a class="mobile-logo" href="index.html">styles<span>.</span></a>
-            <nav class="account-links" aria-label="Account">
-                <a class="active" href="login.html" aria-current="page">Log in</a>
-                <a href="signup.html">Sign up</a>
-            </nav>
-            <p>Pre-loved, re-loved</p>
-            <label>Search <input id="search" type="search" placeholder="Find a piece"></label>
-            <button id="cart" type="button" aria-label="Shopping bag, 0 items">
-                <svg class="cart-icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5 8h14l1 12H4L5 8Z"></path>
-                    <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
-                </svg>
-                <span class="cart-count" id="cart-count" aria-hidden="true">0</span>
-            </button>
-        </div>
-        
-
-    </header>
-    <aside>
-        <a class="logo" href="index.html">styles<span>.</span></a>
-        <nav aria-label="Main navigation">
-            <a href="index.html" class="active" aria-current="page">Home</a>
-            <a href="shop.html">Shop</a>
-            <a href="collections.html">Collections</a>
-            <a href="sell.html">Sell</a>
-            <a href="about.html">Our story</a>
-        </nav>
-    </aside>
+    <script src="js/header.js"></script>
+    <script src="js/sidebar.js"></script>
     <main>
+        <p id="message" role="status"></p>
         <section class="auth-layout">
             <p class="auth-eyebrow">WELCOME BACK</p>
             <h1>Log in<span class="accent-dot">.</span></h1>
@@ -59,11 +32,8 @@
             </form>
             <p class="auth-switch">New to Styles? <a href="signup.html">Create an account</a></p>
         </section>
-        <footer class="site-footer">
-            <span>STYLES® — SECOND LIFE, FIRST CHOICE.</span>
-            <span>TAKE GOOD CARE OF GOOD THINGS.</span>
-        </footer>
+        <script src="js/footer.js"></script>
     </main>
-    <script src="script.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
